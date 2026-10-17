@@ -52,7 +52,7 @@ document.querySelectorAll('.tab').forEach(tab => {
 // ===== Open / closed status (salon local time: America/New_York) =====
 // Hours as [open, close] in minutes from midnight (null = closed). Index 0 = Sunday.
 const HOURS = [
-  null,                 // Sun – closed
+  [12 * 60, 16 * 60],   // Sun
   [9 * 60, 19 * 60],    // Mon
   [9 * 60, 19 * 60],    // Tue
   [9 * 60, 19 * 60],    // Wed
